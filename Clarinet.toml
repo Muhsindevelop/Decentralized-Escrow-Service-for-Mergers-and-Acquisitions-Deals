@@ -13,6 +13,11 @@ epoch = '3.2'
 [contracts.deal-metadata-store]
 path = 'contracts/deal-metadata-store.clar'
 clarity_version = 3
+epoch = '3.2'
+
+[contracts.deal-roles-v1]
+path = 'contracts/deal-roles-v1.clar'
+clarity_version = 3
 epoch = 'latest'
 
 [contracts.escrow-core-v1]
